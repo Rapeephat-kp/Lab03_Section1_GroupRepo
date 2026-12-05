@@ -27,4 +27,10 @@ public class FizzBuzz
         return result;
     }
 
+    public static void main(String[] args) {
+        for (String s : generate()) {
+            System.out.println(s);
+        }
+    }
+
 }
