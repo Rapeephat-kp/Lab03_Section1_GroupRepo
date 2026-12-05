@@ -11,17 +11,17 @@ public class FizzBuzzTest {
     }
     
     @Test
-    void testFizz() {
+    public void testFizz() {
         assertEquals("Fizz", FizzBuzz.convert(3));
     }
 
     @Test
-    void testBuzz() {
+    public void testBuzz() {
         assertEquals("Buzz", FizzBuzz.convert(5));
     }
 
     @Test
-    void testFizzBuzz() {
+    public void testFizzBuzz() {
         assertEquals("FizzBuzz", FizzBuzz.convert(15));
     }
 
