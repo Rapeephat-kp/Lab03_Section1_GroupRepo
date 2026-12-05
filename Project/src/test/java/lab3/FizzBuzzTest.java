@@ -1,20 +1,13 @@
 package lab3;
 
-import static org.junit.Assert.assertTrue;
-
+import static org.junit.Assert.assertEquals;
 import org.junit.Test;
 
-/**
- * Unit test for simple App.
- */
-public class FizzBuzzTest 
-{
-    /**
-     * Rigorous Test :-)
-     */
+public class FizzBuzzTest {
+
     @Test
-    public void shouldAnswerWithTrue()
-    {
-        assertTrue( true );
+    public void testNumberOne() {
+        assertEquals("1", FizzBuzz.convert(1));
     }
+    
 }
