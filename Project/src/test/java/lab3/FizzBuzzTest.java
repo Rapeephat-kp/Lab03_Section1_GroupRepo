@@ -26,44 +26,44 @@ public class FizzBuzzTest {
     }
 
     @Test
-    void testNumberTwo() {
+    public void testNumberTwo() {
         assertEquals("2", FizzBuzz.convert(2));
     }
 
     @Test
-    void testFizzSix() {
+    public void testFizzSix() {
         assertEquals("Fizz", FizzBuzz.convert(6));
     }
 
     @Test
-    void testBuzzTen() {
+    public void testBuzzTen() {
         assertEquals("Buzz", FizzBuzz.convert(10));
     }
 
     @Test
-    void testFizzBuzzThirty() {
+    public void testFizzBuzzThirty() {
         assertEquals("FizzBuzz", FizzBuzz.convert(30));
     }
 
     // Additional test cases (50-100)
 
     @Test
-    void testFizzFiftyOne() {
+    public void testFizzFiftyOne() {
         assertEquals("Fizz", FizzBuzz.convert(51));
     }
 
     @Test
-    void testBuzzFiftyFive() {
+    public void testBuzzFiftyFive() {
         assertEquals("Buzz", FizzBuzz.convert(55));
     }
 
     @Test
-    void testFizzBuzzSeventyFive() {
+    public void testFizzBuzzSeventyFive() {
         assertEquals("FizzBuzz", FizzBuzz.convert(75));
     }
 
     @Test
-    void testBuzzOneHundred() {
+    public void testBuzzOneHundred() {
         assertEquals("Buzz", FizzBuzz.convert(100));
     }
     
