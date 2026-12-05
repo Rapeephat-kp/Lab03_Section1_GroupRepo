@@ -6,7 +6,9 @@
 
 ## หน้าที่ที่รับผิดชอบ
 Piyada_0525 : Tester
+
 Rapeephat_0567 : Coder
+
 Suchada_0680 : Refactor
 
 
