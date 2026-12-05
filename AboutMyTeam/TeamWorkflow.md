@@ -18,4 +18,4 @@ Suchada_0680 : Refactor
 2. Rapeephat_0567 (Coder) สร้าง Method ให้ผ่าน Test
 3. Suchada_0680 (Refactor) ปรับโครงสร้างโค้ด
 4. Piyada_0525 (Tester) รัน `mvn test` แล้ว merge เข้า main และ push
-5. ทำซ้ำข้อ 1–4 จนครบทุกรอบของโจทย์
+5. ทำซ้ำข้อ 1–4 จนกว่าจะได้ตามเป้าหมายที่วางไว้ของโจทย์
