@@ -2,10 +2,17 @@ package lab3;
 
 public class FizzBuzz 
 {
+    private static final int FIZZ_DIVISOR = 3;
+    private static final int BUZZ_DIVISOR = 5;
+
     public static String convert(int n) {
-        if (n % 3 == 0 && n % 5 == 0) return "FizzBuzz";
-        if (n % 3 == 0) return "Fizz";
-        if (n % 5 == 0) return "Buzz";
+        if (isDivisible(n, FIZZ_DIVISOR) && isDivisible(n, 5)) return "FizzBuzz";
+        if (isDivisible(n, FIZZ_DIVISOR)) return "Fizz";
+        if (isDivisible(n, BUZZ_DIVISOR)) return "Buzz";
     return String.valueOf(n);
+    }
+
+    private static boolean isDivisible(int n, int division){
+        return n % division == 0;
     }
 }
